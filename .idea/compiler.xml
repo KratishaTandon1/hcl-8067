@@ -8,9 +8,11 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="hrms" />
+        <module name="hrmseurekaserver" />
+        <module name="hrmsdatabase" />
         <module name="SpringCoreFundamentals" />
         <module name="hclhrms" />
-        <module name="hrmsdatabase" />
+        <module name="hrmsPayroll" />
         <module name="hrms-app" />
       </profile>
       <profile name="Annotation profile for jwtdemo" enabled="true">
@@ -18,6 +20,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
         </processorPath>
         <module name="jwtdemo" />
@@ -29,7 +32,9 @@
       <module name="hclhrms" options="-parameters" />
       <module name="hrms" options="-parameters" />
       <module name="hrms-app" options="-parameters" />
+      <module name="hrmsPayroll" options="-parameters" />
       <module name="hrmsdatabase" options="-parameters" />
+      <module name="hrmseurekaserver" options="-parameters" />
       <module name="jwtdemo" options="-parameters" />
     </option>
   </component>

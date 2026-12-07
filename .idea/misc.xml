@@ -12,6 +12,8 @@
         <option value="$PROJECT_DIR$/hrmsdatabase/hrmsdatabase/pom.xml" />
         <option value="$PROJECT_DIR$/hrmsdatabase/pom.xml" />
         <option value="$PROJECT_DIR$/Module3/jwtDemo/backend/pom.xml" />
+        <option value="$PROJECT_DIR$/hrmspayroll/pom.xml" />
+        <option value="$PROJECT_DIR$/hrmseurekaserver/pom.xml" />
       </list>
     </option>
   </component>
